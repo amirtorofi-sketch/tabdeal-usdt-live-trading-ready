@@ -1,6 +1,6 @@
 {
-  "_trade_counter": 26609,
-  "_paper_balance_usdt": 3400.214384557973,
+  "_trade_counter": 26612,
+  "_paper_balance_usdt": 3398.8275352733012,
   "CELOUSDT__smc__last_candle": "2026-12-04 23:30:00",
   "DOGEUSDT__smc__last_candle": "2026-12-05 17:15:00",
   "EGLDUSDT__smc__last_candle": "2026-12-06 08:00:00",
@@ -9,7 +9,7 @@
   "INITUSDT__smc__last_candle": "2026-12-06 10:15:00",
   "PORTALUSDT__smc__last_candle": "2026-12-05 06:00:00",
   "SUNUSDT__st__last_candle": "2026-12-04 14:45:00",
-  "VETUSDT__smc__last_candle": "2026-12-04 23:15:00",
+  "VETUSDT__smc__last_candle": "2026-12-06 10:30:00",
   "VOXELUSDT__smc__last_candle": "2025-12-17 02:30:00",
   "ARKMUSDT__smc__last_candle": "2026-12-06 08:00:00",
   "CHRUSDT__smc__last_candle": "2026-12-04 23:30:00",
@@ -18,7 +18,7 @@
   "ORDIUSDT__smc__last_candle": "2026-12-04 22:45:00",
   "PAXGUSDT__st__last_candle": "2026-12-04 13:30:00",
   "SOLUSDT__smc__last_candle": "2026-12-05 23:00:00",
-  "XLMUSDT__smc__last_candle": "2026-12-05 12:30:00",
+  "XLMUSDT__smc__last_candle": "2026-12-06 10:30:00",
   "YGGUSDT__smc__last_candle": "2026-12-05 17:15:00",
   "LUNCUSDT__smc__last_candle": "2026-12-06 09:00:00",
   "1INCHUSDT__smc__last_candle": "2026-12-06 05:00:00",
@@ -135,7 +135,7 @@
   "FTTUSDT__smc__last_candle": "2026-12-05 01:15:00",
   "IOTAUSDT__st__last_candle": "2026-11-29 08:15:00",
   "POLYXUSDT__smc__last_candle": "2026-12-06 09:30:00",
-  "STRKUSDT__smc__last_candle": "2026-12-06 00:30:00",
+  "STRKUSDT__smc__last_candle": "2026-12-06 10:30:00",
   "XLMUSDT__st__last_candle": "2026-12-06 10:00:00",
   "ZKUSDT__smc__last_candle": "2026-12-05 17:45:00",
   "CFXUSDT__st__last_candle": "2026-12-04 03:45:00",
@@ -375,7 +375,7 @@
     "trade_id": 23600,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553227131,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 723.4,
       "status": "open"
@@ -397,7 +397,7 @@
     "trade_id": 23937,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553222527,
+    "last_checked_ms": 1796554150592,
     "lot_a": {
       "qty": 3092.7,
       "status": "closed"
@@ -420,7 +420,7 @@
     "trade_id": 26171,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553226491,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 0.004065,
       "status": "open"
@@ -442,7 +442,7 @@
     "trade_id": 26280,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553225152,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 23.219,
       "status": "open"
@@ -464,7 +464,7 @@
     "trade_id": 26281,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553226491,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 4.78,
       "status": "open"
@@ -486,7 +486,7 @@
     "trade_id": 26282,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553226491,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 0.00267,
       "status": "open"
@@ -508,35 +508,13 @@
     "trade_id": 26284,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227132,
+    "last_checked_ms": 1796554153511,
     "lot_a": {
       "qty": 16949.1,
       "status": "open"
     },
     "lot_b": {
       "qty": 16949.2,
-      "status": "open"
-    }
-  },
-  "AAVEUSDT__smc": {
-    "direction": "short",
-    "entry": 77.051,
-    "sl": 81.29512525410202,
-    "tp1": 70.68481211884699,
-    "tp2": 64.31862423769398,
-    "source_label": "ICT/SMC v2",
-    "opened_at": "2026-12-04 23:30:00",
-    "margin_symbol": "AAVE_USDT",
-    "trade_id": 26286,
-    "margin_usdt": 10.0,
-    "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222525,
-    "lot_a": {
-      "qty": 0.129,
-      "status": "open"
-    },
-    "lot_b": {
-      "qty": 0.13,
       "status": "open"
     }
   },
@@ -552,7 +530,7 @@
     "trade_id": 26287,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553222526,
+    "last_checked_ms": 1796554148764,
     "lot_a": {
       "qty": 145.2,
       "status": "closed"
@@ -575,7 +553,7 @@
     "trade_id": 26288,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222526,
+    "last_checked_ms": 1796554150592,
     "lot_a": {
       "qty": 265.6,
       "status": "closed"
@@ -598,7 +576,7 @@
     "trade_id": 26293,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225150,
+    "last_checked_ms": 1796554153507,
     "lot_a": {
       "qty": 6.61,
       "status": "open"
@@ -620,7 +598,7 @@
     "trade_id": 26296,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228430,
+    "last_checked_ms": 1796554154623,
     "lot_a": {
       "qty": 18.0554,
       "status": "open"
@@ -642,7 +620,7 @@
     "trade_id": 26297,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228431,
+    "last_checked_ms": 1796554154623,
     "lot_a": {
       "qty": 2.67,
       "status": "open"
@@ -664,7 +642,7 @@
     "trade_id": 26298,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228432,
+    "last_checked_ms": 1796554155699,
     "lot_a": {
       "qty": 52.5,
       "status": "open"
@@ -686,7 +664,7 @@
     "trade_id": 26299,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228432,
+    "last_checked_ms": 1796554155699,
     "lot_a": {
       "qty": 13.5,
       "status": "open"
@@ -708,7 +686,7 @@
     "trade_id": 26300,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225149,
+    "last_checked_ms": 1796554153506,
     "lot_a": {
       "qty": 234.7417,
       "status": "closed"
@@ -731,7 +709,7 @@
     "trade_id": 26304,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228431,
+    "last_checked_ms": 1796554154623,
     "lot_a": {
       "qty": 147.6,
       "status": "open"
@@ -753,7 +731,7 @@
     "trade_id": 26305,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228432,
+    "last_checked_ms": 1796554155700,
     "lot_a": {
       "qty": 14.14,
       "status": "open"
@@ -775,7 +753,7 @@
     "trade_id": 26308,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225148,
+    "last_checked_ms": 1796554150594,
     "lot_a": {
       "qty": 19.87,
       "status": "open"
@@ -797,7 +775,7 @@
     "trade_id": 26310,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225149,
+    "last_checked_ms": 1796554153507,
     "lot_a": {
       "qty": 25.35,
       "status": "open"
@@ -819,7 +797,7 @@
     "trade_id": 26311,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225149,
+    "last_checked_ms": 1796554153507,
     "lot_a": {
       "qty": 869.56,
       "status": "closed"
@@ -842,7 +820,7 @@
     "trade_id": 26314,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227131,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 4544.42,
       "status": "open"
@@ -864,7 +842,7 @@
     "trade_id": 26318,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225150,
+    "last_checked_ms": 1796554153507,
     "lot_a": {
       "qty": 114351.0,
       "status": "open"
@@ -886,7 +864,7 @@
     "trade_id": 26322,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225148,
+    "last_checked_ms": 1796554150594,
     "lot_a": {
       "qty": 522193.2,
       "status": "open"
@@ -908,7 +886,7 @@
     "trade_id": 26324,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225149,
+    "last_checked_ms": 1796554153507,
     "lot_a": {
       "qty": 69.3962,
       "status": "open"
@@ -930,7 +908,7 @@
     "trade_id": 26328,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225150,
+    "last_checked_ms": 1796554153507,
     "lot_a": {
       "qty": 104.9868,
       "status": "open"
@@ -952,7 +930,7 @@
     "trade_id": 26329,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222527,
+    "last_checked_ms": 1796554150593,
     "lot_a": {
       "qty": 2105.26,
       "status": "closed"
@@ -975,7 +953,7 @@
     "trade_id": 26345,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228430,
+    "last_checked_ms": 1796554154623,
     "lot_a": {
       "qty": 783.3,
       "status": "closed"
@@ -998,7 +976,7 @@
     "trade_id": 26348,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228430,
+    "last_checked_ms": 1796554154623,
     "lot_a": {
       "qty": 82.068,
       "status": "closed"
@@ -1021,7 +999,7 @@
     "trade_id": 26357,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227131,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 1124.8,
       "status": "closed"
@@ -1044,7 +1022,7 @@
     "trade_id": 26361,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228431,
+    "last_checked_ms": 1796554154623,
     "lot_a": {
       "qty": 38.4,
       "status": "open"
@@ -1066,7 +1044,7 @@
     "trade_id": 26368,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225152,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 380.2,
       "status": "closed"
@@ -1089,7 +1067,7 @@
     "trade_id": 26371,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553225152,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 32502.7,
       "status": "open"
@@ -1111,7 +1089,7 @@
     "trade_id": 26384,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222526,
+    "last_checked_ms": 1796554150592,
     "lot_a": {
       "qty": 27.5785,
       "status": "closed"
@@ -1134,7 +1112,7 @@
     "trade_id": 26411,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227132,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 10045.2,
       "status": "closed"
@@ -1157,7 +1135,7 @@
     "trade_id": 26428,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553222527,
+    "last_checked_ms": 1796554150593,
     "lot_a": {
       "qty": 4761.9047,
       "status": "open"
@@ -1179,7 +1157,7 @@
     "trade_id": 26431,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553225151,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 591.8,
       "status": "open"
@@ -1201,35 +1179,13 @@
     "trade_id": 26433,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553225148,
+    "last_checked_ms": 1796554150593,
     "lot_a": {
       "qty": 96.463,
       "status": "open"
     },
     "lot_b": {
       "qty": 96.463,
-      "status": "open"
-    }
-  },
-  "ADAUSDT__smc": {
-    "direction": "short",
-    "entry": 0.12045,
-    "sl": 0.12446048774895788,
-    "tp1": 0.1144342683765632,
-    "tp2": 0.10841853675312639,
-    "source_label": "ICT/SMC v2",
-    "opened_at": "2026-12-05 14:15:00",
-    "margin_symbol": "ADA_USDT",
-    "trade_id": 26461,
-    "margin_usdt": 10.0,
-    "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222526,
-    "lot_a": {
-      "qty": 83.0,
-      "status": "open"
-    },
-    "lot_b": {
-      "qty": 83.0,
       "status": "open"
     }
   },
@@ -1245,7 +1201,7 @@
     "trade_id": 26471,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222527,
+    "last_checked_ms": 1796554150592,
     "lot_a": {
       "qty": 3239.9,
       "status": "open"
@@ -1267,7 +1223,7 @@
     "trade_id": 26484,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553228432,
+    "last_checked_ms": 1796554155700,
     "lot_a": {
       "qty": 2643.1,
       "status": "closed"
@@ -1290,7 +1246,7 @@
     "trade_id": 26497,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222528,
+    "last_checked_ms": 1796554150593,
     "lot_a": {
       "qty": 0.84352,
       "status": "closed"
@@ -1313,7 +1269,7 @@
     "trade_id": 26499,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225151,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 0.30415,
       "status": "open"
@@ -1335,7 +1291,7 @@
     "trade_id": 26500,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225151,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 155.03875,
       "status": "closed"
@@ -1358,7 +1314,7 @@
     "trade_id": 26503,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228432,
+    "last_checked_ms": 1796554155700,
     "lot_a": {
       "qty": 1712.3,
       "status": "closed"
@@ -1381,7 +1337,7 @@
     "trade_id": 26507,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222527,
+    "last_checked_ms": 1796554150593,
     "lot_a": {
       "qty": 5858230.8,
       "status": "open"
@@ -1403,7 +1359,7 @@
     "trade_id": 26508,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222528,
+    "last_checked_ms": 1796554150593,
     "lot_a": {
       "qty": 8.0,
       "status": "closed"
@@ -1426,7 +1382,7 @@
     "trade_id": 26509,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225151,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 1.38,
       "status": "open"
@@ -1448,7 +1404,7 @@
     "trade_id": 26511,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227796,
+    "last_checked_ms": 1796554154622,
     "lot_a": {
       "qty": 30441.4,
       "status": "closed"
@@ -1471,7 +1427,7 @@
     "trade_id": 26512,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225150,
+    "last_checked_ms": 1796554153507,
     "lot_a": {
       "qty": 1.5898,
       "status": "open"
@@ -1480,29 +1436,6 @@
       "qty": 1.5898,
       "status": "open"
     }
-  },
-  "WUSDT__smc": {
-    "direction": "long",
-    "entry": 0.0068000000000000005,
-    "sl": 0.0068000000000000005,
-    "tp1": 0.007087715136519111,
-    "tp2": 0.007375430273038223,
-    "source_label": "ICT/SMC v2",
-    "opened_at": "2026-12-05 19:30:00",
-    "margin_symbol": "W_USDT",
-    "trade_id": 26513,
-    "margin_usdt": 10.0,
-    "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228431,
-    "lot_a": {
-      "qty": 1470.5,
-      "status": "closed"
-    },
-    "lot_b": {
-      "qty": 1470.6,
-      "status": "open"
-    },
-    "realized_pnl": 0.42308510825135165
   },
   "BBUSDT__smc": {
     "direction": "long",
@@ -1516,7 +1449,7 @@
     "trade_id": 26514,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222527,
+    "last_checked_ms": 1796554150592,
     "lot_a": {
       "qty": 2898.5,
       "status": "closed"
@@ -1539,7 +1472,7 @@
     "trade_id": 26515,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225150,
+    "last_checked_ms": 1796554153507,
     "lot_a": {
       "qty": 2512.5,
       "status": "closed"
@@ -1562,7 +1495,7 @@
     "trade_id": 26517,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225152,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 16.168,
       "status": "closed"
@@ -1585,7 +1518,7 @@
     "trade_id": 26519,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227132,
+    "last_checked_ms": 1796554154622,
     "lot_a": {
       "qty": 1801801801.8,
       "status": "open"
@@ -1607,7 +1540,7 @@
     "trade_id": 26520,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228431,
+    "last_checked_ms": 1796554154623,
     "lot_a": {
       "qty": 0.9615,
       "status": "closed"
@@ -1630,35 +1563,13 @@
     "trade_id": 26524,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225149,
+    "last_checked_ms": 1796554153506,
     "lot_a": {
       "qty": 26.8,
       "status": "open"
     },
     "lot_b": {
       "qty": 26.9,
-      "status": "open"
-    }
-  },
-  "DYDXUSDT__smc": {
-    "direction": "short",
-    "entry": 0.0521,
-    "sl": 0.053409854131173745,
-    "tp1": 0.05013521880323938,
-    "tp2": 0.04817043760647875,
-    "source_label": "ICT/SMC v2",
-    "opened_at": "2026-12-05 21:30:00",
-    "margin_symbol": "DYDX_USDT",
-    "trade_id": 26525,
-    "margin_usdt": 10.0,
-    "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225148,
-    "lot_a": {
-      "qty": 191.93,
-      "status": "open"
-    },
-    "lot_b": {
-      "qty": 191.94,
       "status": "open"
     }
   },
@@ -1674,7 +1585,7 @@
     "trade_id": 26526,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225152,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 269.8,
       "status": "open"
@@ -1696,7 +1607,7 @@
     "trade_id": 26527,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228431,
+    "last_checked_ms": 1796554154623,
     "lot_a": {
       "qty": 21612.2,
       "status": "closed"
@@ -1719,7 +1630,7 @@
     "trade_id": 26528,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228431,
+    "last_checked_ms": 1796554154623,
     "lot_a": {
       "qty": 55.0964,
       "status": "closed"
@@ -1742,7 +1653,7 @@
     "trade_id": 26530,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225150,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 52.8,
       "status": "closed"
@@ -1765,7 +1676,7 @@
     "trade_id": 26531,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227131,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 171.2328,
       "status": "closed"
@@ -1779,7 +1690,7 @@
   "EIGENUSDT__smc": {
     "direction": "long",
     "entry": 0.06705,
-    "sl": 0.06486466101469701,
+    "sl": 0.06705,
     "tp1": 0.07032800847795448,
     "tp2": 0.07360601695590895,
     "source_label": "ICT/SMC v2",
@@ -1788,15 +1699,16 @@
     "trade_id": 26533,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225149,
+    "last_checked_ms": 1796554152335,
     "lot_a": {
       "qty": 149.14,
-      "status": "open"
+      "status": "closed"
     },
     "lot_b": {
       "qty": 149.14,
       "status": "open"
-    }
+    },
+    "realized_pnl": 0.48888218440213116
   },
   "FETUSDT__smc": {
     "direction": "short",
@@ -1810,7 +1722,7 @@
     "trade_id": 26539,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225149,
+    "last_checked_ms": 1796554153506,
     "lot_a": {
       "qty": 104.821,
       "status": "open"
@@ -1832,7 +1744,7 @@
     "trade_id": 26540,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553226491,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 4504.5,
       "status": "closed"
@@ -1855,7 +1767,7 @@
     "trade_id": 26547,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227132,
+    "last_checked_ms": 1796554154622,
     "lot_a": {
       "qty": 335.5,
       "status": "closed"
@@ -1878,7 +1790,7 @@
     "trade_id": 26548,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228430,
+    "last_checked_ms": 1796554154622,
     "lot_a": {
       "qty": 5.457,
       "status": "open"
@@ -1900,7 +1812,7 @@
     "trade_id": 26549,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225152,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 3.5,
       "status": "open"
@@ -1922,7 +1834,7 @@
     "trade_id": 26550,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553226491,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 3306440.9,
       "status": "closed"
@@ -1945,7 +1857,7 @@
     "trade_id": 26551,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228431,
+    "last_checked_ms": 1796554155699,
     "lot_a": {
       "qty": 82.47,
       "status": "open"
@@ -1958,7 +1870,7 @@
   "SUSDT__smc": {
     "direction": "long",
     "entry": 0.0245,
-    "sl": 0.023864493138296507,
+    "sl": 0.0245,
     "tp1": 0.025453260292555242,
     "tp2": 0.026406520585110487,
     "source_label": "ICT/SMC v2",
@@ -1967,15 +1879,16 @@
     "trade_id": 26553,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227132,
+    "last_checked_ms": 1796554153511,
     "lot_a": {
       "qty": 408.1,
-      "status": "open"
+      "status": "closed"
     },
     "lot_b": {
       "qty": 408.1,
       "status": "open"
-    }
+    },
+    "realized_pnl": 0.389025525391794
   },
   "BICOUSDT__smc": {
     "direction": "short",
@@ -1989,7 +1902,7 @@
     "trade_id": 26554,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222527,
+    "last_checked_ms": 1796554150592,
     "lot_a": {
       "qty": 1333.33333,
       "status": "open"
@@ -2011,7 +1924,7 @@
     "trade_id": 26556,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228432,
+    "last_checked_ms": 1796554155699,
     "lot_a": {
       "qty": 0.01209,
       "status": "open"
@@ -2033,7 +1946,7 @@
     "trade_id": 26558,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553226491,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 163.66,
       "status": "closed"
@@ -2056,7 +1969,7 @@
     "trade_id": 26559,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225151,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 53.5762,
       "status": "closed"
@@ -2079,7 +1992,7 @@
     "trade_id": 26560,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553227131,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 254.2372,
       "status": "open"
@@ -2101,7 +2014,7 @@
     "trade_id": 26561,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228431,
+    "last_checked_ms": 1796554154623,
     "lot_a": {
       "qty": 90.7,
       "status": "open"
@@ -2123,7 +2036,7 @@
     "trade_id": 26562,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553228430,
+    "last_checked_ms": 1796554154622,
     "lot_a": {
       "qty": 52.0,
       "status": "open"
@@ -2145,7 +2058,7 @@
     "trade_id": 26563,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222525,
+    "last_checked_ms": 1796554145467,
     "lot_a": {
       "qty": 220.48,
       "status": "closed"
@@ -2168,7 +2081,7 @@
     "trade_id": 26565,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225148,
+    "last_checked_ms": 1796554152335,
     "lot_a": {
       "qty": 1234.5,
       "status": "closed"
@@ -2191,7 +2104,7 @@
     "trade_id": 26566,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227131,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 2.35,
       "status": "closed"
@@ -2214,7 +2127,7 @@
     "trade_id": 26567,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225150,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 626.95,
       "status": "closed"
@@ -2237,7 +2150,7 @@
     "trade_id": 26570,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222526,
+    "last_checked_ms": 1796554150592,
     "lot_a": {
       "qty": 4.6948,
       "status": "closed"
@@ -2260,7 +2173,7 @@
     "trade_id": 26571,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225150,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 5.141388,
       "status": "closed"
@@ -2283,7 +2196,7 @@
     "trade_id": 26572,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225151,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 93.196,
       "status": "closed"
@@ -2306,7 +2219,7 @@
     "trade_id": 26573,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225151,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 208.7,
       "status": "closed"
@@ -2329,7 +2242,7 @@
     "trade_id": 26574,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225152,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 8.08,
       "status": "closed"
@@ -2352,7 +2265,7 @@
     "trade_id": 26579,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222526,
+    "last_checked_ms": 1796554148764,
     "lot_a": {
       "qty": 31.93,
       "status": "closed"
@@ -2375,7 +2288,7 @@
     "trade_id": 26581,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222526,
+    "last_checked_ms": 1796554150592,
     "lot_a": {
       "qty": 1.84,
       "status": "closed"
@@ -2398,7 +2311,7 @@
     "trade_id": 26583,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225149,
+    "last_checked_ms": 1796554153507,
     "lot_a": {
       "qty": 718444.9,
       "status": "closed"
@@ -2421,7 +2334,7 @@
     "trade_id": 26584,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227131,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 40.4612,
       "status": "closed"
@@ -2444,7 +2357,7 @@
     "trade_id": 26590,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225150,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 367.64,
       "status": "open"
@@ -2466,7 +2379,7 @@
     "trade_id": 26591,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225151,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 325.7328,
       "status": "closed"
@@ -2489,7 +2402,7 @@
     "trade_id": 26592,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553225149,
+    "last_checked_ms": 1796554153506,
     "lot_a": {
       "qty": 1469.147,
       "status": "open"
@@ -2511,7 +2424,7 @@
     "trade_id": 26593,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553222527,
+    "last_checked_ms": 1796554150593,
     "lot_a": {
       "qty": 3690.03,
       "status": "open"
@@ -2533,7 +2446,7 @@
     "trade_id": 26594,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222527,
+    "last_checked_ms": 1796554150593,
     "lot_a": {
       "qty": 0.022,
       "status": "open"
@@ -2555,7 +2468,7 @@
     "trade_id": 26595,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225148,
+    "last_checked_ms": 1796554150593,
     "lot_a": {
       "qty": 104.1,
       "status": "open"
@@ -2577,7 +2490,7 @@
     "trade_id": 26596,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225150,
+    "last_checked_ms": 1796554153507,
     "lot_a": {
       "qty": 8741.2,
       "status": "open"
@@ -2599,7 +2512,7 @@
     "trade_id": 26597,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225151,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 269905.5,
       "status": "open"
@@ -2621,7 +2534,7 @@
     "trade_id": 26598,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227131,
+    "last_checked_ms": 1796554153510,
     "lot_a": {
       "qty": 2998.5,
       "status": "open"
@@ -2643,7 +2556,7 @@
     "trade_id": 26599,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553227132,
+    "last_checked_ms": 1796554154622,
     "lot_a": {
       "qty": 877.1,
       "status": "open"
@@ -2665,35 +2578,13 @@
     "trade_id": 26600,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222527,
+    "last_checked_ms": 1796554150593,
     "lot_a": {
       "qty": 25923.5,
       "status": "open"
     },
     "lot_b": {
       "qty": 25923.5,
-      "status": "open"
-    }
-  },
-  "ALGOUSDT__smc": {
-    "direction": "long",
-    "entry": 0.12455,
-    "sl": 0.11929640721792571,
-    "tp1": 0.1324303891731114,
-    "tp2": 0.14031077834622285,
-    "source_label": "ICT/SMC v2",
-    "opened_at": "2026-12-06 09:45:00",
-    "margin_symbol": "ALGO_USDT",
-    "trade_id": 26602,
-    "margin_usdt": 10.0,
-    "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222526,
-    "lot_a": {
-      "qty": 80.2,
-      "status": "open"
-    },
-    "lot_b": {
-      "qty": 80.3,
       "status": "open"
     }
   },
@@ -2709,7 +2600,7 @@
     "trade_id": 26603,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553222526,
+    "last_checked_ms": 1796554150592,
     "lot_a": {
       "qty": 97.2,
       "status": "open"
@@ -2731,7 +2622,7 @@
     "trade_id": 26604,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225148,
+    "last_checked_ms": 1796554152335,
     "lot_a": {
       "qty": 392.15,
       "status": "open"
@@ -2753,7 +2644,7 @@
     "trade_id": 26605,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553225152,
+    "last_checked_ms": 1796554153509,
     "lot_a": {
       "qty": 44.05286,
       "status": "open"
@@ -2775,7 +2666,7 @@
     "trade_id": 26606,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553228432,
+    "last_checked_ms": 1796554155699,
     "lot_a": {
       "qty": 129.7,
       "status": "open"
@@ -2797,7 +2688,7 @@
     "trade_id": 26607,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553260882,
+    "last_checked_ms": 1796554150592,
     "lot_a": {
       "qty": 208.203,
       "status": "open"
@@ -2819,7 +2710,7 @@
     "trade_id": 26608,
     "margin_usdt": 10.0,
     "notional_usdt": 20.0,
-    "last_checked_ms": 1796553264636,
+    "last_checked_ms": 1796554153508,
     "lot_a": {
       "qty": 94.1619,
       "status": "open"
@@ -2841,13 +2732,79 @@
     "trade_id": 26609,
     "margin_usdt": 10.0,
     "notional_usdt": 30.0,
-    "last_checked_ms": 1796553268840,
+    "last_checked_ms": 1796554154622,
     "lot_a": {
       "qty": 225.56,
       "status": "open"
     },
     "lot_b": {
       "qty": 225.56,
+      "status": "open"
+    }
+  },
+  "STRKUSDT__smc": {
+    "direction": "long",
+    "entry": 0.0632,
+    "sl": 0.05659914044127267,
+    "tp1": 0.07310128933809101,
+    "tp2": 0.08300257867618202,
+    "source_label": "ICT/SMC v2",
+    "opened_at": "2026-12-06 10:30:00",
+    "margin_symbol": "STRK_USDT",
+    "trade_id": 26610,
+    "margin_usdt": 10.0,
+    "notional_usdt": 20.0,
+    "last_checked_ms": 1796554183660,
+    "lot_a": {
+      "qty": 158.22,
+      "status": "open"
+    },
+    "lot_b": {
+      "qty": 158.23,
+      "status": "open"
+    }
+  },
+  "VETUSDT__smc": {
+    "direction": "long",
+    "entry": 0.00400785,
+    "sl": 0.00394293898966831,
+    "tp1": 0.004105216515497535,
+    "tp2": 0.00420258303099507,
+    "source_label": "ICT/SMC v2",
+    "opened_at": "2026-12-06 10:30:00",
+    "margin_symbol": "VET_USDT",
+    "trade_id": 26611,
+    "margin_usdt": 10.0,
+    "notional_usdt": 20.0,
+    "last_checked_ms": 1796554187477,
+    "lot_a": {
+      "qty": 2495.1,
+      "status": "open"
+    },
+    "lot_b": {
+      "qty": 2495.1,
+      "status": "open"
+    }
+  },
+  "XLMUSDT__smc": {
+    "direction": "long",
+    "entry": 0.11459,
+    "sl": 0.11279002003527784,
+    "tp1": 0.11728996994708324,
+    "tp2": 0.11998993989416647,
+    "source_label": "ICT/SMC v2",
+    "opened_at": "2026-12-06 10:30:00",
+    "margin_symbol": "XLM_USDT",
+    "trade_id": 26612,
+    "margin_usdt": 10.0,
+    "notional_usdt": 20.0,
+    "last_checked_ms": 1796554190641,
+    "lot_a": {
+      "qty": 87.2,
+      "status": "open"
+    },
+    "lot_b": {
+      "qty": 87.3,
       "status": "open"
     }
   }
